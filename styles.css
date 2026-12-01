@@ -632,3 +632,9 @@
 
 /* Slightly enlarge only The Bean execution campaign board. */
 @media(min-width:761px){.bean-study-row:has(img[src="/bean-campaign-final.png"]){grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(30px,5vw,75px)}}
+
+/* December finishing touches */
+.expertise-skills .pill{font-size:12.5px;padding:9.5px 14px}
+.academic-study:has(img[src$="/BIOLINK%20LifeSciences%20Logo.png"]) ~ .academic-study-content .academic-study-visuals img{width:82%;max-width:360px;justify-self:center;background:transparent}
+.academic-study:has(img[src$="/BIOLINK%20LifeSciences%20Logo.png"]) .academic-study-cover img{background:transparent}
+.cert-logo-item img[src="/canva-cert-logo.png"]{border-radius:50%;clip-path:circle(49% at 50% 50%)}
