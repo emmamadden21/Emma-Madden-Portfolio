@@ -617,3 +617,10 @@
 .pirates-identity-board{width:100%;max-width:940px;margin-left:auto;margin-right:auto}
 .pirates-campaign-grid figure{max-width:410px;margin-left:auto;margin-right:auto}
 @media(max-width:750px){.pirates-campaign-grid figure{max-width:390px}}
+
+/* Marketing Research & AI: full-width strategy copy, centered slide pair. */
+.academic-study-section:has(>.research-highlight-grid){grid-template-columns:minmax(0,1fr);gap:26px;align-items:start}
+.academic-study-section:has(>.research-highlight-grid)>div:first-child{width:100%;max-width:none}
+.academic-study-section:has(>.research-highlight-grid)>.research-highlight-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;width:min(100%,1060px);margin:8px auto 0;align-items:start;justify-content:center}
+.academic-study-section:has(>.research-highlight-grid)>.research-highlight-grid img{grid-column:auto;display:block;width:100%;max-width:none;height:auto;max-height:none;object-fit:contain;margin:0;justify-self:center}
+@media(max-width:700px){.academic-study-section:has(>.research-highlight-grid)>.research-highlight-grid{grid-template-columns:1fr;gap:22px;max-width:520px}}
